@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link id="dynamic-favicon" rel="icon" type="image/svg+xml">
+     <title>De mí para ti</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+    <!-- Pantalla de carga -->
+    <div class="loader">
+        <div class="loader-content">
+            <p>Hay algo escrito para ti…</p>
+            <div class="gold-line"></div>
+        </div>
+    </div>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+
+        <!-- Sobre -->
+        <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-body"></div>
+        </div>
+
+        <p class="open-text">Ábrelo…</p>
+
+        <!-- Carta -->
+        <div class="letter" id="letter">
+            <div class="letter-content">
+
+                <div class="date-location">
+                    <span id="current-date"></span>
+                    <br>
+                    Guadalajara, Jal
+                </div>
+
+                <div class="letter-text" id="letter-text">
+                    <!-- Aquí irá el texto con efecto typewriter -->
+                </div>
+
+                <button class="close-btn" id="closeBtn">Cerrar</button>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
